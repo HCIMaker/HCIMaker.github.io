@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My first author paper has been accepted by IMWUT'26! Imagine your bed can understand your sleep stages by "shaking" your body with imperceptible vibration. (It even works under a 14-inch mattress :sunglasses:)
+My first-author paper, [SleepVibe: Sleep Stage Monitoring Through Active Bed-Frame Vibration](https://dl.acm.org/doi/10.1145/3857933), is now published in IMWUT 2026! Imagine your bed can understand your sleep stages by "shaking" your body with imperceptible vibration. (It even works under a 14-inch mattress :sunglasses:)
